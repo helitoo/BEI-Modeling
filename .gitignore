@@ -1,0 +1,18 @@
+# Blender auto-backups
+*.blend1
+*.blend2
+*.blend@
+
+# Claude local settings (personal, may contain secrets)
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
